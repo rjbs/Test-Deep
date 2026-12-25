@@ -608,6 +608,8 @@ sub cmp_bag
 
 sub superhashof
 {
+  confess "superhashof expects exactly one argument" unless @_ == 1;
+
   require Test::Deep::Hash;
 
   my $val = shift;
@@ -617,6 +619,8 @@ sub superhashof
 
 sub subhashof
 {
+  confess "subhashof expects exactly one argument" unless @_ == 1;
+
   require Test::Deep::Hash;
 
   my $val = shift;
